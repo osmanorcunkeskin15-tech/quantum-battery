@@ -1,1 +1,1 @@
-# kuantum-batarya
+# Quantum Battery
